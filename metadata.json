@@ -1,0 +1,7 @@
+{
+  "name": "Prévision d'Embouteillages",
+  "description": "Une application pour prédire les conditions de circulation et éviter les embouteillages en utilisant l'API Gemini. Entrez un point de départ et une destination pour obtenir une estimation du temps de trajet, le niveau de congestion et des suggestions d'itinéraires.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
